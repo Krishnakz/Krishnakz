@@ -1,10 +1,6 @@
 <div align="center">
 
-<img width="100%" alt="Sureshkrishna — AI and Full-Stack Developer" src="https://capsule-render.vercel.app/api?type=rect&height=210&color=0:080C18,50:3B247A,100:10182D&text=SURESHKRISHNA&fontSize=48&fontColor=FFFFFF&fontAlignY=43&desc=AI%20%26%20Full-Stack%20Developer%20in%20the%20Making&descSize=17&descAlignY=65&animation=fadeIn"/>
-
-<img width="650" alt="Hey, I'm Sureshkrishna! AI and Full-Stack Developer. Building modern web experiences." src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&duration=3000&pause=1000&color=8B5CF6&center=true&vCenter=true&width=650&lines=Hey%2C+I'm+Sureshkrishna!;AI+%26+Full-Stack+Developer;Building+Modern+Web+Experiences;Learning+Something+New+Every+Day"/>
-
-<br/>
+<img src="./assets/profile-banner.svg" width="100%" alt="Sureshkrishna — AI and Full-Stack Developer"/>
 
 **AI & Full-Stack Developer in the Making**
 
