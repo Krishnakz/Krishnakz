@@ -58,6 +58,12 @@ I'm a Computer Science (Artificial Intelligence) student at N.M.S.S. Vellaichamy
 - International research paper presentations covering AI-powered sentiment analysis, NLP-based spam detection and digital rights.
 - Continued learning in prompt engineering, generative AI and AI fundamentals.
 
+## Certifications
+
+[![OpenAI Academy — Applied AI Foundations](https://img.shields.io/badge/OpenAI%20Academy-Applied%20AI%20Foundations-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://oaiacademy.credential.net/99ced363-9795-4a8e-b878-a5a51a7482f8)
+
+- **Applied AI Foundations** — OpenAI Academy · Issued December 2026 · [Verify credential](https://oaiacademy.credential.net/99ced363-9795-4a8e-b878-a5a51a7482f8)
+
 ## GitHub Activity
 
 <div align="center">
