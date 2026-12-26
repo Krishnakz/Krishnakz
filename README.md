@@ -55,6 +55,8 @@ I'm a Computer Science (Artificial Intelligence) student at N.M.S.S. Vellaichamy
 
 Four separate AI practice applications, built with original AI-assisted implementations. Source, setup steps and unit tests are available in each repository.
 
+**[Combined December batch submission repository](https://github.com/Krishnakz/codealpha_tasks)**
+
 | Project | Implementation |
 | :--- | :--- |
 | **[VisionTrack — Object Detection & Tracking](https://github.com/Krishnakz/CodeAlpha_VisionTrack)** | YOLOv8, OpenCV and ByteTrack · image/video processing, tracking and CSV reports. |
@@ -80,7 +82,9 @@ Four separate AI practice applications, built with original AI-assisted implemen
 
 <div align="center">
 
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=Krishnakz&show_icons=true&theme=transparent&hide_border=true&hide_rank=true&count_private=false)
+[![Verified GitHub activity snapshot — 138 contributions, 85 December commits, 10 repositories created](./assets/github-activity.png)](https://github.com/Krishnakz#js-contribution-activity)
+
+<sub>Snapshot verified on 26 December 2026; the contribution history below updates live on GitHub.</sub>
 
 ![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnakz&layout=compact&theme=transparent&hide_border=true)
 
