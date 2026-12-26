@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/profile-banner.svg" width="100%" alt="Suresh krishna — AI and Full-Stack Developer"/>
+<img src="./assets/cinematic-banner.svg?v=3de3928" width="100%" alt="Suresh krishna — AI and Full-Stack Developer"/>
 
 **AI & Full-Stack Developer in the Making**
 
@@ -53,6 +53,7 @@ I'm a Computer Science (Artificial Intelligence) student at N.M.S.S. Vellaichamy
 
 ## Experience & Research
 
+- **Artificial Intelligence Intern — CodeAlpha** · Dec 2026 – Present. Working on practical AI projects in computer vision, generative music, NLP and language translation.
 - Generative AI internship at **CS Infotech**.
 - Python development internship experience with **Cognifyz Technologies**.
 - International research paper presentations covering AI-powered sentiment analysis, NLP-based spam detection and digital rights.
