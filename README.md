@@ -51,6 +51,17 @@ I'm a Computer Science (Artificial Intelligence) student at N.M.S.S. Vellaichamy
 
 [Explore all public repositories](https://github.com/Krishnakz?tab=repositories)
 
+## CodeAlpha AI Internship Projects
+
+Four separate AI practice applications, built with original AI-assisted implementations. Source, setup steps and unit tests are available in each repository.
+
+| Project | Implementation |
+| :--- | :--- |
+| **[VisionTrack — Object Detection & Tracking](https://github.com/Krishnakz/CodeAlpha_VisionTrack)** | YOLOv8, OpenCV and ByteTrack · image/video processing, tracking and CSV reports. |
+| **[MelodyLab — AI Music Generator](https://github.com/Krishnakz/CodeAlpha_MelodyLab)** | Trainable Markov sequence model · synthetic training corpus, MIDI export and WAV preview. |
+| **[CampusFAQ — FAQ Chatbot](https://github.com/Krishnakz/CodeAlpha_CampusFAQ)** | NLP with TF-IDF similarity · editable knowledge base, matched sources and confidence fallback. |
+| **[LinguaBridge — Language Translator](https://github.com/Krishnakz/CodeAlpha_LinguaBridge)** | Multilingual translation and pronunciation · 13 languages, text and MP3 export. |
+
 ## Experience & Research
 
 - **Artificial Intelligence Intern — CodeAlpha** · Dec 2026 – Present. Working on practical AI projects in computer vision, generative music, NLP and language translation.
