@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/sureshkrishna-split-wind.gif" width="100%" alt="Sureshkrishna — AI and Full-Stack Developer"/>
+<img src="./assets/sureshkrishna-bold-wind.gif" width="100%" alt="Sureshkrishna — AI and Full-Stack Developer"/>
 
 **AI & Full-Stack Developer in the Making**
 
