@@ -2,13 +2,11 @@
 
 <img src="./assets/sureshkrishna-bold-wind.gif" width="100%" alt="Sureshkrishna — AI and Full-Stack Developer"/>
 
-**AI & Full-Stack Developer in the Making**
+**Aspiring AI & Full-Stack Developer**
 
 B.Sc. Computer Science (AI) · Madurai, India
 
-[![CodeAlpha — AI Internship Completed](https://img.shields.io/badge/CodeAlpha-AI%20Internship%20Completed-8b1530?style=for-the-badge)](https://www.linkedin.com/feed/update/urn:li:share:7544650850284195840/)
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sureshkrishnakz/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nilavan._.kz/) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/653530809508167701)
+[![Portfolio](./assets/skill-badges/portfolio.svg)](https://sureshkrishna-kohl.vercel.app/) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sureshkrishnakz/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nilavan._.kz/) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/653530809508167701)
 
 </div>
 
@@ -24,35 +22,35 @@ I'm a Computer Science (Artificial Intelligence) student at N.M.S.S. Vellaichamy
 
 ## Tech Stack & Applied Skills
 
-Tools and techniques used in my coursework, internships, AI-assisted projects and personal development work.
+Technologies and techniques from my coursework, internships and project work. Currently exploring OpenAI's ChatGPT APIs alongside my existing AI integrations.
 
 ### Languages & Frontend
 
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white) ![Java](https://img.shields.io/badge/Java-B07219?style=for-the-badge&logo=openjdk&logoColor=white) ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black) ![PHP](https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white) ![SQL](https://img.shields.io/badge/SQL-4479A1?style=for-the-badge) ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white) ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white) ![Bootstrap](https://img.shields.io/badge/Bootstrap-7952B3?style=for-the-badge&logo=bootstrap&logoColor=white)
+![Python](./assets/skill-badges/python.svg) ![Java](./assets/skill-badges/java.svg) ![JavaScript](./assets/skill-badges/javascript.svg) ![PHP](./assets/skill-badges/php.svg) ![SQL](./assets/skill-badges/sql.svg) ![HTML5](./assets/skill-badges/html5.svg) ![CSS3](./assets/skill-badges/css3.svg) ![Bootstrap](./assets/skill-badges/bootstrap.svg)
 
 ### Backend, APIs & App Frameworks
 
-![Flask](https://img.shields.io/badge/Flask-20232A?style=for-the-badge&logo=flask&logoColor=white) ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white) ![Express.js](https://img.shields.io/badge/Express.js-303030?style=for-the-badge&logo=express&logoColor=white) ![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white) ![REST APIs](https://img.shields.io/badge/REST%20APIs-8B1530?style=for-the-badge) ![JSON](https://img.shields.io/badge/JSON-20232A?style=for-the-badge&logo=json&logoColor=white) ![CORS](https://img.shields.io/badge/CORS-475569?style=for-the-badge) ![Gunicorn](https://img.shields.io/badge/Gunicorn-499848?style=for-the-badge&logo=gunicorn&logoColor=white)
+![Flask](./assets/skill-badges/flask.svg) ![Node.js](./assets/skill-badges/node-js.svg) ![Express.js](./assets/skill-badges/express-js.svg) ![Streamlit](./assets/skill-badges/streamlit.svg) ![REST APIs](./assets/skill-badges/rest-apis.svg) ![JSON](./assets/skill-badges/json.svg) ![CORS](./assets/skill-badges/cors.svg) ![Gunicorn](./assets/skill-badges/gunicorn.svg)
 
 ### Data Science & Machine Learning
 
-![Scikit-learn](https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=black) ![NumPy](https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white) ![Pandas](https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white) ![Joblib](https://img.shields.io/badge/Joblib-374151?style=for-the-badge) ![TF-IDF](https://img.shields.io/badge/TF--IDF-7C3AED?style=for-the-badge) ![Naive Bayes](https://img.shields.io/badge/Naive%20Bayes-7C3AED?style=for-the-badge) ![Logistic Regression](https://img.shields.io/badge/Logistic%20Regression-7C3AED?style=for-the-badge) ![Cosine Similarity](https://img.shields.io/badge/Cosine%20Similarity-7C3AED?style=for-the-badge)
+![Scikit-learn](./assets/skill-badges/scikit-learn.svg) ![NumPy](./assets/skill-badges/numpy.svg) ![Pandas](./assets/skill-badges/pandas.svg) ![Joblib](./assets/skill-badges/joblib.svg) ![TF-IDF](./assets/skill-badges/tf-idf.svg) ![Naive Bayes](./assets/skill-badges/naive-bayes.svg) ![Logistic Regression](./assets/skill-badges/logistic-regression.svg) ![Cosine Similarity](./assets/skill-badges/cosine-similarity.svg)
 
 ### AI, Computer Vision & Generative AI
 
-![Gemini API](https://img.shields.io/badge/Gemini%20API-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white) ![Natural Language Processing](https://img.shields.io/badge/Natural%20Language%20Processing-8B1530?style=for-the-badge) ![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=for-the-badge&logo=opencv&logoColor=white) ![YOLOv8](https://img.shields.io/badge/YOLOv8-111827?style=for-the-badge&logo=ultralytics&logoColor=white) ![ByteTrack](https://img.shields.io/badge/ByteTrack-475569?style=for-the-badge) ![Pillow](https://img.shields.io/badge/Pillow-374151?style=for-the-badge) ![Prompt Engineering](https://img.shields.io/badge/Prompt%20Engineering-8B1530?style=for-the-badge) ![Markov Models](https://img.shields.io/badge/Markov%20Models-7C3AED?style=for-the-badge) ![Text-to-Speech](https://img.shields.io/badge/Text--to--Speech-8B1530?style=for-the-badge) ![Machine Translation](https://img.shields.io/badge/Machine%20Translation-8B1530?style=for-the-badge)
+![Gemini API](./assets/skill-badges/gemini-api.svg) ![OpenAI API (ChatGPT)](./assets/skill-badges/openai-api-chatgpt.svg) ![Natural Language Processing](./assets/skill-badges/natural-language-processing.svg) ![OpenCV](./assets/skill-badges/opencv.svg) ![YOLOv8](./assets/skill-badges/yolov8.svg) ![ByteTrack](./assets/skill-badges/bytetrack.svg) ![Pillow](./assets/skill-badges/pillow.svg) ![Prompt Engineering](./assets/skill-badges/prompt-engineering.svg) ![Markov Models](./assets/skill-badges/markov-models.svg) ![Text-to-Speech](./assets/skill-badges/text-to-speech.svg) ![Machine Translation](./assets/skill-badges/machine-translation.svg)
 
 ### Databases & Local Development
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white) ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white) ![phpMyAdmin](https://img.shields.io/badge/phpMyAdmin-6C78AF?style=for-the-badge&logo=phpmyadmin&logoColor=white) ![XAMPP](https://img.shields.io/badge/XAMPP-FB7A24?style=for-the-badge&logo=xampp&logoColor=white) ![Apache](https://img.shields.io/badge/Apache-D22128?style=for-the-badge&logo=apache&logoColor=white)
+![MySQL](./assets/skill-badges/mysql.svg) ![MariaDB](./assets/skill-badges/mariadb.svg) ![phpMyAdmin](./assets/skill-badges/phpmyadmin.svg) ![XAMPP](./assets/skill-badges/xampp.svg) ![Apache](./assets/skill-badges/apache.svg)
 
 ### Automation, Documents & Productivity
 
-![Google Apps Script](https://img.shields.io/badge/Google%20Apps%20Script-4285F4?style=for-the-badge&logo=googleappsscript&logoColor=white) ![Google Forms](https://img.shields.io/badge/Google%20Forms-7248B9?style=for-the-badge&logo=googleforms&logoColor=white) ![Google Sheets](https://img.shields.io/badge/Google%20Sheets-34A853?style=for-the-badge&logo=googlesheets&logoColor=white) ![Google Drive](https://img.shields.io/badge/Google%20Drive-4285F4?style=for-the-badge&logo=googledrive&logoColor=white) ![Brevo](https://img.shields.io/badge/Brevo-0B996E?style=for-the-badge&logo=brevo&logoColor=white) ![pypdf](https://img.shields.io/badge/pypdf-475569?style=for-the-badge) ![python-docx](https://img.shields.io/badge/python--docx-475569?style=for-the-badge) ![gTTS](https://img.shields.io/badge/gTTS-475569?style=for-the-badge) ![deep-translator](https://img.shields.io/badge/deep--translator-475569?style=for-the-badge)
+![Google Apps Script](./assets/skill-badges/google-apps-script.svg) ![Google Forms](./assets/skill-badges/google-forms.svg) ![Google Sheets](./assets/skill-badges/google-sheets.svg) ![Google Drive](./assets/skill-badges/google-drive.svg) ![Brevo](./assets/skill-badges/brevo.svg) ![pypdf](./assets/skill-badges/pypdf.svg) ![python-docx](./assets/skill-badges/python-docx.svg) ![gTTS](./assets/skill-badges/gtts.svg) ![deep-translator](./assets/skill-badges/deep-translator.svg)
 
 ### Development, Testing & Deployment
 
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white) ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white) ![VS Code](https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white) ![PyCharm](https://img.shields.io/badge/PyCharm-21D789?style=for-the-badge&logo=pycharm&logoColor=black) ![Python unittest](https://img.shields.io/badge/Python%20unittest-3776AB?style=for-the-badge&logo=python&logoColor=white) ![dotenv](https://img.shields.io/badge/dotenv-ECD53F?style=for-the-badge&logo=dotenv&logoColor=black) ![Vercel](https://img.shields.io/badge/Vercel-181717?style=for-the-badge&logo=vercel&logoColor=white) ![Render](https://img.shields.io/badge/Render-46E3B7?style=for-the-badge&logo=render&logoColor=black) ![GitHub Pages](https://img.shields.io/badge/GitHub%20Pages-181717?style=for-the-badge&logo=githubpages&logoColor=white)
+![Git](./assets/skill-badges/git.svg) ![GitHub](./assets/skill-badges/github.svg) ![VS Code](./assets/skill-badges/vs-code.svg) ![PyCharm](./assets/skill-badges/pycharm.svg) ![Python unittest](./assets/skill-badges/python-unittest.svg) ![dotenv](./assets/skill-badges/dotenv.svg) ![Vercel](./assets/skill-badges/vercel.svg) ![Render](./assets/skill-badges/render.svg) ![GitHub Pages](./assets/skill-badges/github-pages.svg)
 
 ### Practical Development Skills
 
@@ -100,8 +98,6 @@ Four separate AI practice applications, built with original AI-assisted implemen
 ## Certifications
 
 - **Virtual Internship in Artificial Intelligence** — CodeAlpha · Issued 1 January 2027 · [View completion certificate](https://www.linkedin.com/feed/update/urn:li:share:7544650850284195840/)
-
-[![OpenAI Academy — Applied AI Foundations](https://img.shields.io/badge/OpenAI%20Academy-Applied%20AI%20Foundations-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://oaiacademy.credential.net/99ced363-9795-4a8e-b878-a5a51a7482f8)
 
 - **Applied AI Foundations** — OpenAI Academy · Issued December 2026 · [Verify credential](https://oaiacademy.credential.net/99ced363-9795-4a8e-b878-a5a51a7482f8)
 
