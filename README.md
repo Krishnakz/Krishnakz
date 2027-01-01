@@ -71,9 +71,15 @@ Technologies and techniques from my coursework, internships and project work. Cu
 
 [Explore all public repositories](https://github.com/Krishnakz?tab=repositories)
 
-## CodeAlpha AI Internship Projects
+## Internships
 
-**Completed · 1–30 December 2026** · Certificate issued 1 January 2027 · [View completion certificate](https://www.linkedin.com/feed/update/urn:li:share:7544650850284195840/)
+| Role & Organization | Duration | Experience |
+| :--- | :--- | :--- |
+| **Artificial Intelligence Intern — CodeAlpha** | 1–30 Dec 2026 · Completed | Practical AI applications in computer vision, NLP, translation and original music sequence generation. [Completion certificate](https://www.linkedin.com/feed/update/urn:li:share:7544650850284195840/) |
+| **Python Development Intern — Cognifyz IT Solutions Pvt. Ltd.** | 2 Jul–2 Aug 2026 · Completed | Applied core Python, data handling, algorithms and software engineering practices to practical development tasks. |
+| **Generative AI Intern — CS Infotech, Madurai** | 20 May–9 Jun 2026 · Completed | Explored generative AI applications, model concepts, content research, technical communication and assigned project modules. |
+
+### CodeAlpha — Internship Projects
 
 Four separate AI practice applications, built with original AI-assisted implementations. Source, setup steps and unit tests are available in each repository.
 
@@ -88,17 +94,23 @@ Four separate AI practice applications, built with original AI-assisted implemen
 
 ## Experience & Research
 
-- **Artificial Intelligence Intern — CodeAlpha** · 1–30 December 2026 (Completed). Explored practical AI projects in computer vision, generative music, NLP and language translation.
-- Generative AI internship at **CS Infotech**.
-- Python development internship experience with **Cognifyz Technologies**.
-- International research paper presentations covering AI-powered sentiment analysis, NLP-based spam detection and digital rights.
-- Continued learning in prompt engineering, generative AI and AI fundamentals.
+### Research Papers & International Presentations
+
+| Research paper | International conference |
+| :--- | :--- |
+| **AI-Powered Opinion Mining: A Comparison of Lexicon-Based and Machine Learning-Based Approaches** | XI International Congress on Global Practice of Multidisciplinary Scientific Studies · Germany |
+| **AI-Trained Spam Email Detection: Comparative Analysis of Spam Email Detection using NLP Techniques** | ISPEC 14th International Conference on Social Science & Humanities · Dubai, UAE |
+| **If Buying Isn't Owning, Then Piracy Isn't Stealing: A Debate on Digital Rights** | 4th International Iyonya Scientific Research Congress · İzmir, Türkiye |
+
+Research interests: applied AI, natural language processing, sentiment analysis, comparative machine learning and digital rights.
 
 ## Certifications
 
 - **Virtual Internship in Artificial Intelligence** — CodeAlpha · Issued 1 January 2027 · [View completion certificate](https://www.linkedin.com/feed/update/urn:li:share:7544650850284195840/)
 
 - **Applied AI Foundations** — OpenAI Academy · Issued December 2026 · [Verify credential](https://oaiacademy.credential.net/99ced363-9795-4a8e-b878-a5a51a7482f8)
+
+- **30 Days MasterClass in Artificial Intelligence** — NoviTech R&D Pvt. Ltd. · 22 June–25 July 2026 · Training in machine learning, deep learning and AI model implementations.
 
 ## GitHub Activity & Stats
 
