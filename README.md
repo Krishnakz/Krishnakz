@@ -101,17 +101,17 @@ Four separate AI practice applications, built with original AI-assisted implemen
 
 - **Applied AI Foundations** — OpenAI Academy · Issued December 2026 · [Verify credential](https://oaiacademy.credential.net/99ced363-9795-4a8e-b878-a5a51a7482f8)
 
-## GitHub Activity
+## GitHub Activity & Stats
 
 <div align="center">
 
-[![Verified GitHub activity snapshot — 138 contributions, 85 December commits, 10 repositories created](./assets/github-activity.png)](https://github.com/Krishnakz#js-contribution-activity)
+[![GitHub activity dashboard: 136 contributions, 13 public repositories, 10 active days and a 4-day longest streak — verified 1 January 2027](./assets/activity/activity-dashboard.svg)](https://github.com/Krishnakz#js-contribution-activity)
 
-<sub>Snapshot verified on 26 December 2026; the contribution history below updates live on GitHub.</sub>
+[![Repository language mix and monthly contribution insights — verified 1 January 2027](./assets/activity/repository-insights.svg)](https://github.com/Krishnakz?tab=repositories)
 
-![Top languages](https://github-readme-stats.vercel.app/api/top-langs/?username=Krishnakz&layout=compact&theme=transparent&hide_border=true)
+<sub>Snapshot verified on 1 January 2027 from my public GitHub profile. Language mix represents primary languages by repository count, not lines of code. Visit the live contribution history below for the latest activity.</sub>
 
-[View contribution history](https://github.com/Krishnakz#js-contribution-activity)
+[View live contribution history](https://github.com/Krishnakz#js-contribution-activity) · [Browse public repositories](https://github.com/Krishnakz?tab=repositories)
 
 </div>
 

@@ -1,0 +1,91 @@
+{
+  "snapshot": "2027-01-01",
+  "calendarStart": "2025-12-28",
+  "calendarEnd": "2027-01-01",
+  "total": 136,
+  "publicRepositories": 13,
+  "activeDays": [
+    [
+      "2026-06-06",
+      12,
+      4
+    ],
+    [
+      "2026-06-28",
+      13,
+      4
+    ],
+    [
+      "2026-08-21",
+      7,
+      3
+    ],
+    [
+      "2026-08-22",
+      4,
+      2
+    ],
+    [
+      "2026-08-23",
+      2,
+      1
+    ],
+    [
+      "2026-12-24",
+      9,
+      3
+    ],
+    [
+      "2026-12-25",
+      1,
+      1
+    ],
+    [
+      "2026-12-26",
+      83,
+      4
+    ],
+    [
+      "2026-12-27",
+      2,
+      1
+    ],
+    [
+      "2027-01-01",
+      3,
+      1
+    ]
+  ],
+  "languages": [
+    [
+      "Python",
+      8,
+      "#F5C56E"
+    ],
+    [
+      "JavaScript",
+      3,
+      "#F7D757"
+    ],
+    [
+      "PHP",
+      1,
+      "#AB9CF9"
+    ],
+    [
+      "Unclassified",
+      1,
+      "#777F91"
+    ]
+  ],
+  "longestStreak": 4,
+  "monthlyContributions": {
+    "2026-06": 25,
+    "2026-08": 13,
+    "2026-12": 95,
+    "2027-01": 3
+  },
+  "source": "https://github.com/Krishnakz",
+  "repositorySource": "https://github.com/Krishnakz?tab=repositories",
+  "note": "Public profile snapshot, manually verified; counts are not fabricated or automatically refreshed."
+}
