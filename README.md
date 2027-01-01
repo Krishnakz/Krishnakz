@@ -67,7 +67,6 @@ Technologies and techniques from my coursework, internships and project work. Cu
 | **[MD Frames](https://md-frames.freehosting.dev/)** | Custom photo-frame e-commerce platform with product previews, ordering and an admin dashboard. |
 | **[StudyMate AI](https://github.com/Krishnakz/StudyMate-AI)** | AI-focused study assistant project. |
 | **[Fake News Detection](https://github.com/Krishnakz/fake-news-detection)** | Machine learning project exploring news classification. |
-| **SMS Shield** | Python and Flask application for identifying spam SMS messages using Naive Bayes. |
 | **National Mathematics Day 2026** | Automated national-level quiz, certificate generation and email delivery using Google Forms and Apps Script. |
 
 [Explore all public repositories](https://github.com/Krishnakz?tab=repositories)
