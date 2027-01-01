@@ -6,7 +6,9 @@
 
 B.Sc. Computer Science (AI) · Madurai, India
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/suresh-krishna-b078a2388/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nilavan._.kz/) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/653530809508167701)
+[![CodeAlpha — AI Internship Completed](https://img.shields.io/badge/CodeAlpha-AI%20Internship%20Completed-8b1530?style=for-the-badge)](https://www.linkedin.com/feed/update/urn:li:share:7544650850284195840/)
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/sureshkrishnakz/) [![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://www.instagram.com/nilavan._.kz/) [![Discord](https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white)](https://discord.com/users/653530809508167701)
 
 </div>
 
@@ -53,9 +55,11 @@ I'm a Computer Science (Artificial Intelligence) student at N.M.S.S. Vellaichamy
 
 ## CodeAlpha AI Internship Projects
 
+**Completed · 1–30 December 2026** · Certificate issued 1 January 2027 · [View completion certificate](https://www.linkedin.com/feed/update/urn:li:share:7544650850284195840/)
+
 Four separate AI practice applications, built with original AI-assisted implementations. Source, setup steps and unit tests are available in each repository.
 
-**[Combined December batch submission repository](https://github.com/Krishnakz/codealpha_tasks)**
+**[Explore the complete internship project collection](https://github.com/Krishnakz/codealpha_tasks)**
 
 | Project | Implementation |
 | :--- | :--- |
@@ -66,13 +70,15 @@ Four separate AI practice applications, built with original AI-assisted implemen
 
 ## Experience & Research
 
-- **Artificial Intelligence Intern — CodeAlpha** · Dec 2026 – Present. Working on practical AI projects in computer vision, generative music, NLP and language translation.
+- **Artificial Intelligence Intern — CodeAlpha** · 1–30 December 2026 (Completed). Explored practical AI projects in computer vision, generative music, NLP and language translation.
 - Generative AI internship at **CS Infotech**.
 - Python development internship experience with **Cognifyz Technologies**.
 - International research paper presentations covering AI-powered sentiment analysis, NLP-based spam detection and digital rights.
 - Continued learning in prompt engineering, generative AI and AI fundamentals.
 
 ## Certifications
+
+- **Virtual Internship in Artificial Intelligence** — CodeAlpha · Issued 1 January 2027 · [View completion certificate](https://www.linkedin.com/feed/update/urn:li:share:7544650850284195840/)
 
 [![OpenAI Academy — Applied AI Foundations](https://img.shields.io/badge/OpenAI%20Academy-Applied%20AI%20Foundations-10A37F?style=for-the-badge&logo=openai&logoColor=white)](https://oaiacademy.credential.net/99ced363-9795-4a8e-b878-a5a51a7482f8)
 
